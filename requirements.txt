@@ -1,0 +1,10 @@
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+transformers>=4.40.0
+supervision>=0.6.0
+matplotlib>=3.7.0
+pillow>=10.0.0
+pandas>=2.1.0
+requests>=2.31.0
+huggingface-hub>=0.18.1
