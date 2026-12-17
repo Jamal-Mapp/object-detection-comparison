@@ -42,9 +42,8 @@ pip install -r requirements.txt
 
 Authenticate with Hugging Face  
 
-This project requires access to the official Stability AI model weights.  
-Log in to your Hugging Face account and generate a token.  
-Open compare_object_detectors.py and replace:  
+The script calls `huggingface_hub.login` and loads Grounding DINO (`IDEA-Research/grounding-dino-base`) from the Hugging Face Hub.  
+Set the `HF_TOKEN` environment variable, or open `compare_object_detectors.py` and replace:  
 
 ```python
 hf_token = "YOUR_HUGGINGFACE_TOKEN"
@@ -69,4 +68,16 @@ Orange boxes: DETR predictions
 Blue boxes: Grounding DINO predictions  
 Green boxes: Ground-truth annotations  
 
-Example output images will be displayed in separate matplotlib windows.  
+Example output images will be displayed in separate matplotlib windows. The repository does not store saved outputs or timing logs, and the README reports no benchmark numbers.
+
+---
+
+## Repository Contents
+
+| File | Description |
+|------|-------------|
+| `compare_object_detectors.py` | Script version. |
+| `notebooks/compare_object_detectors.ipynb` | Notebook version with saved outputs (about 15 MB because output images are embedded). |
+| `requirements.txt`, `environment.yml` | Dependencies (minimum versions only). |
+| `CITATION.cff` | Citation metadata. |
+| `LICENSE` | MIT License. |
