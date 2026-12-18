@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Object Detection Model Comparison"
+type: software
+authors:
+  - family-names: Mapp
+    given-names: Jamal
+license: MIT
+repository-code: "https://github.com/Jamal-Mapp/object-detection-comparison"
+abstract: "Project repository comparing Faster R-CNN, DETR, and Grounding DINO on COCO 2017 sample images."
